@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Web Developer Portfolio">
+    <title>Web Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons for Modern Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+    
+    <!-- Colorful trailing cursors -->
+    <div class="cursor-trail trail-1"></div>
+    <div class="cursor-trail trail-2"></div>
+    <div class="cursor-trail trail-3"></div>
+
+    <header class="header">
+        <a href="#" class="logo">Dev<span>Portfolio.</span></a>
+        
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="home">
+            <div class="home-content staggered-fade" data-animation>
+                <h3>Hello, It's Me Taqveem ulhaq</h3>
+                <h1>Creative <span>Web Developer</span></h1>
+                <h3>And I'm a <span class="multiple-text">UI/UX Enthusiast</span></h3>
+                <p>I build interactive, accessible, and stunning digital experiences. Specializing in modern web technologies, I transform ideas into aesthetic realities.</p>
+                
+                <div class="social-media">
+                    <a href="https://github.com/Taqveem99" target="_blank"><i class='bx bxl-github'></i></a>
+                    <a href="https://www.linkedin.com/in/taqveem-ulhaq-1388a925a/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://www.tiktok.com/@taqveem.ulhaq7" target="_blank"><i class='bx bxl-tiktok'></i></a>
+                    <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                </div>
+                
+                <a href="#contact" class="btn">Hire Me</a>
+                <a href="#portfolio" class="btn btn-secondary">View My Work</a>
+            </div>
+            <div class="home-img glass-panel drop-fade" data-animation>
+                <img src="images/1000974957a.jpg" alt="Aesthetic Geometric Background">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="about-content slide-up" data-animation>
+                <h2 class="heading">About <span>Me</span></h2>
+                <h3>Crafting Digital Magic</h3>
+                <p>With a passion for pristine code and beautifully crafted user interfaces, I specialize in bridging the gap between design and engineering. My focus is on creating web applications that are as functionally robust as they are visually engaging.</p>
+                <div class="skills-container">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3 / SCSS</span>
+                    <span class="skill-tag">JavaScript (ES6+)</span>
+                    <span class="skill-tag">React / Next.js</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Figma</span>
+                </div>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio">
+            <h2 class="heading slide-up" data-animation>Latest <span>Projects</span></h2>
+            
+            <div class="portfolio-container slide-up" data-animation>
+                <div class="portfolio-box glass-panel">
+                    <img src="images/project1.png" alt="Dashboard App">
+                    <div class="portfolio-layer">
+                        <h4>SaaS Dashboard</h4>
+                        <p>Modern data analytics dashboard with real-time updates and interactive charts.</p>
+                        <a href="#"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-box glass-panel">
+                    <img src="images/project2.png" alt="E-commerce App">
+                    <div class="portfolio-layer">
+                        <h4>Aura E-Commerce</h4>
+                        <p>Mobile-first storefront with fluid animations and seamless checkout experience.</p>
+                        <a href="#"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-box glass-panel">
+                    <img src="images/project3.png" alt="AI Landing Page">
+                    <div class="portfolio-layer">
+                        <h4>Nexus AI</h4>
+                        <p>Aesthetic landing page for a conceptual AI tool, featuring scroll-driven animations.</p>
+                        <a href="#"><i class='bx bx-link-external'></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <h2 class="heading slide-up" data-animation>My <span>Services</span></h2>
+            
+            <div class="services-container slide-up" data-animation>
+                <div class="services-box glass-panel">
+                    <i class='bx bx-code-alt'></i>
+                    <h3>Web Development</h3>
+                    <p>Building responsive and performant websites using the latest modern stacks and best practices.</p>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+
+                <div class="services-box glass-panel">
+                    <i class='bx bx-crop'></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Creating intuitive, accessible, and stunning user interfaces that elevate brand identity.</p>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+
+                <div class="services-box glass-panel">
+                    <i class='bx bxl-android'></i>
+                    <h3>Frontend Architecture</h3>
+                    <p>Designing scalable design systems and robust folder structures for large applications.</p>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="heading slide-up" data-animation>Contact <span>Me!</span></h2>
+            
+            <form id="contact-form" class="glass-form slide-up" data-animation>
+                <div class="input-box">
+                    <input type="text" name="user_name" placeholder="Full Name" required>
+                    <input type="email" name="user_email" placeholder="Email Address" required>
+                </div>
+                <div class="input-box">
+                    <input type="number" name="contact_number" placeholder="Mobile Number" required>
+                    <input type="text" name="subject" placeholder="Email Subject" required>
+                </div>
+                <textarea name="message" id="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2026 by Web Dev | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // Replace 'YOUR_PUBLIC_KEY' with your actual EmailJS Public Key
+            emailjs.init("Np44QzYTKcso7nis8");
+        })();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
